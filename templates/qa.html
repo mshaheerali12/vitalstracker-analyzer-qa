@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MHTS | Maternal Health Q&A</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='qa.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>💬 Maternal Health Q&A</h1>
+        <p>Ask questions based on your current health analysis</p>
+    </header>
+
+    <div class="card">
+
+        <div class="context-box">
+            <h3>📌 Your Current Context</h3>
+            <p><strong>Risk Level:</strong> <span id="riskLevel">Loading...</span></p>
+            <p><strong>Precautions:</strong></p>
+            <ul id="precautionsList"></ul>
+        </div>
+
+        <div class="qa-box">
+            <label>Ask a Question</label>
+            <textarea id="question" placeholder="e.g. Is walking safe for me right now?"></textarea>
+            <button onclick="askQuestion()">
+                <i class="fa-solid fa-paper-plane"></i> Ask
+            </button>
+        </div>
+
+        <div class="answer-box" id="answerBox">
+            <h3>🤍 Answer</h3>
+            <p id="answerText">Your answer will appear here...</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', path='qa.js') }}"></script>
+</body>
+</html>

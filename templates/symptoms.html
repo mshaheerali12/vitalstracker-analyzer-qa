@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MHTS | Health Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='style2.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🩺 Health Analysis</h1>
+        <p>Trimester-wise risk & precaution analysis</p>
+    </header>
+
+    <div class="card">
+
+        <div class="status-box">
+            <span>Status:</span>
+            <strong id="status">--</strong>
+        </div>
+
+        <div class="risk-box">
+            <span>Risk Level:</span>
+            <strong id="risk">--</strong>
+        </div>
+
+        <div class="section">
+            <h3>⚠️ Possible Risks</h3>
+            <ul id="risks"></ul>
+        </div>
+
+        <div class="section">
+            <h3>✅ General Precautions</h3>
+            <ul id="precautions"></ul>
+        </div>
+
+      <button onclick="goToQA()">Ask a Question</button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', path='symptoms.js') }}"></script>
+</body>
+</html

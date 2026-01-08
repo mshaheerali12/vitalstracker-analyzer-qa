@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MHTS | Maternal Health Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>🤍 MHTS</h1>
+        <p>Maternal Health Monitoring Dashboard</p>
+    </header>
+
+    <!-- Form -->
+    <form id="healthForm" class="card">
+
+        <h2>Enter Health Details</h2>
+
+        <div class="grid">
+
+            <div class="input-box">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <label>Blood Pressure (mmHg)</label>
+                <input type="text" placeholder="120/80" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-droplet"></i>
+                <label>Glucose Level (mg/dL)</label>
+                <input type="number" placeholder="90" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-heart"></i>
+                <label>Heart Rate (bpm)</label>
+                <input type="number" placeholder="72" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-wave-square"></i>
+                <label>Pulse Rate</label>
+                <input type="number" placeholder="70" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-calendar-week"></i>
+                <label>Pregnancy Stage</label>
+                <select>
+                    <option>1st Trimester</option>
+                    <option>2nd Trimester</option>
+                    <option>3rd Trimester</option>
+                </select>
+            </div>
+
+            <div class="input-box full">
+                <i class="fa-solid fa-notes-medical"></i>
+                <label>Pregnancy Details</label>
+                <textarea placeholder="Previous conditions, symptoms, notes..."></textarea>
+            </div>
+
+        </div>
+
+     <button type="button" onclick="submitVitals()">
+    Analyze Health
+</button>
+
+    </form>
+
+</div>
+
+<script src="{{ url_for('static', path='script.js') }}"></script>
+
+</body>
+</html>
