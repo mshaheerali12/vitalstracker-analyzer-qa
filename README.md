@@ -1,4 +1,4 @@
-italTracking Analyzer QA
+VitalTracking Analyzer QA
 
 VitalTracking Analyzer QA is a node-based analytical question-answering system designed to process, analyze, and reason over vital tracking data using a graph-based LLM workflow. The system is built with LangGraph and OpenAI, where each processing step is represented as a node, and all nodes are interconnected to form a cohesive reasoning pipeline.
 
